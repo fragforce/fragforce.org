@@ -24,12 +24,12 @@ dependencies = [
 [project.optional-dependencies]
 ci = [
     "coverage",
-    "ruff>=0.17.7",
+    "ruff>=0.17.8",
     "unittest-xml-reporting",
 ]
 dev = [
     "coverage>=7.18.0",
-    "ruff>=0.17.7",
+    "ruff>=0.17.8",
     "unittest-xml-reporting",
 ]
 
