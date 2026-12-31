@@ -28,7 +28,7 @@ ci = [
     "unittest-xml-reporting",
 ]
 dev = [
-    "coverage>=7.18.0",
+    "coverage>=7.18.1",
     "ruff>=0.17.8",
     "unittest-xml-reporting",
 ]
